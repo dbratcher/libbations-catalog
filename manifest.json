@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "catalogs": [
+    {
+      "id": "spirits",
+      "kind": "spirit",
+      "name": "Spirits & Liqueurs",
+      "summary": "5,628 whiskeys, gins, rums, liqueurs and more (5,628 with barcodes)",
+      "version": "1",
+      "itemCount": 5628,
+      "url": "https://raw.githubusercontent.com/dbratcher/libbations-catalog/main/v1/spirits-1.sqlite.deflate",
+      "bytes": 1748992,
+      "compressedBytes": 573751,
+      "sha256": "54e3c7490b6e9b3e3f7a625b00da39e5125630e813360dc37cd86423b301aaa5",
+      "license": "Open Database License (ODbL) 1.0",
+      "attribution": "© Open Food Facts contributors",
+      "sourceURL": "https://world.openfoodfacts.org/data"
+    },
+    {
+      "id": "xwines",
+      "kind": "wine",
+      "name": "X-Wines",
+      "summary": "100,646 wines from around the world, with community ratings",
+      "version": "1",
+      "itemCount": 100646,
+      "url": "https://raw.githubusercontent.com/dbratcher/libbations-catalog/main/v1/xwines-1.sqlite.deflate",
+      "bytes": 49815552,
+      "compressedBytes": 11960122,
+      "sha256": "d0fbed0865056088fdb4dc9214c9e8e80d0aa41af0dd7d225efd085b46ce1f65",
+      "license": "CC0 1.0 (public domain)",
+      "attribution": "X-Wines dataset by de Azambuja, Morais, Filipe et al. (2023)",
+      "sourceURL": "https://github.com/rogerioxavier/X-Wines"
+    }
+  ]
+}

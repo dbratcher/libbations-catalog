@@ -1,1 +1,30 @@
 # libbations-catalog
+
+Optional offline catalogues for the Libbations iOS app. The app reads
+`https://raw.githubusercontent.com/dbratcher/libbations-catalog/main/manifest.json`
+and lets people choose which catalogues to download. Each version's files live in their own folder (`v1/`, `v2/`…),
+so a phone part-way through a download never gets a mix of versions.
+
+| Catalogue | File | Source | License |
+|---|---|---|---|
+| X-Wines | `xwines-<version>.sqlite.deflate` | [X-Wines](https://github.com/rogerioxavier/X-Wines): 100,646 wines with average ratings from 21M reviews | CC0 1.0 |
+| Spirits | `spirits-<version>.sqlite.deflate` | Spirits, liqueurs, vermouth and aperitifs from [Open Food Facts](https://world.openfoodfacts.org) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+
+Files are read-only SQLite databases with full-text indexes, compressed with raw DEFLATE.
+The builders and the format are documented in the app repository under `Tools/catalogs`.
+
+## Attribution
+
+- **X-Wines:** de Azambuja, R.X.; Morais, A.J.; Filipe, V. *X-Wines: A Wine Dataset for Recommender Systems and Machine Learning.* Big Data and Cognitive Computing 2023, 7(1), 20. https://doi.org/10.3390/bdcc7010020
+- **Spirits:** contains information from [Open Food Facts](https://world.openfoodfacts.org), made available under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). The spirits catalogue is a derivative database and is shared under the same license. Product photos are linked, not copied. They remain on Open Food Facts under CC BY-SA.
+
+## Publishing a new version
+
+1. Build with `--version N` and `--base-url https://raw.githubusercontent.com/dbratcher/libbations-catalog/main/vN`.
+2. Commit the `.sqlite.deflate` files to a new `vN/` folder, and replace `manifest.json` at the top level.
+
+The manifest must list every catalogue. Rebuild unchanged ones into the new folder, or leave their entries pointing at the older folder.
+The app offers **Update** when a catalogue's version or checksum changes.
+Keep each file under GitHub's 100 MB limit. Once old versions are no longer listed in the manifest, their folders can be deleted.
+
+The repository must be **public** so phones can download without signing in.
