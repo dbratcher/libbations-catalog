@@ -15,6 +15,12 @@ so a phone part-way through a download never gets a mix of versions.
 Files are read-only SQLite databases with full-text indexes, compressed with raw DEFLATE.
 The builders and the format are documented in the app repository under `Tools/catalogs`.
 
+## Online search
+
+`search/catalogbeer/` is the Catalog.beer catalogue split into small JSON files, so the app can search it without
+downloading it all. It's served by GitHub Pages at `https://dbratcher.github.io/libbations-catalog/search/catalogbeer/`.
+`index.json` maps word prefixes to files in the version's folder. Same source and license as the Catalog.beer download.
+
 ## Attribution
 
 - **X-Wines:** de Azambuja, R.X.; Morais, A.J.; Filipe, V. *X-Wines: A Wine Dataset for Recommender Systems and Machine Learning.* Big Data and Cognitive Computing 2023, 7(1), 20. https://doi.org/10.3390/bdcc7010020
@@ -27,6 +33,7 @@ The builders and the format are documented in the app repository under `Tools/ca
 2. Commit the `.sqlite.deflate` files to a new `vN/` folder, and replace `manifest.json` at the top level.
 
 The manifest must list every catalogue. Rebuild unchanged ones into the new folder, or leave their entries pointing at the older folder.
+After a new Catalog.beer version, also replace `search/catalogbeer/` with the output of `build_beer_search.py`, using the same version number.
 The app offers **Update** when a catalogue's version or checksum changes.
 Keep each file under GitHub's 100 MB limit. Once old versions are no longer listed in the manifest, their folders can be deleted.
 
