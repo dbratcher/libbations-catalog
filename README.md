@@ -10,6 +10,7 @@ so a phone part-way through a download never gets a mix of versions.
 | X-Wines | `xwines-<version>.sqlite.deflate` | [X-Wines](https://github.com/rogerioxavier/X-Wines): 100,646 wines with average ratings from 21M reviews | CC0 1.0 |
 | Spirits | `spirits-<version>.sqlite.deflate` | Spirits, liqueurs, vermouth and aperitifs from [Open Food Facts](https://world.openfoodfacts.org) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | Beers with Barcodes | `beers-<version>.sqlite.deflate` | Beers with barcodes from [Open Food Facts](https://world.openfoodfacts.org) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| Catalog.beer | `catalogbeer-<version>.sqlite.deflate` | Beers by brewery and style from [Catalog.beer](https://catalog.beer). Version 1 covers 935 of its 7,398 breweries | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Files are read-only SQLite databases with full-text indexes, compressed with raw DEFLATE.
 The builders and the format are documented in the app repository under `Tools/catalogs`.
@@ -18,6 +19,7 @@ The builders and the format are documented in the app repository under `Tools/ca
 
 - **X-Wines:** de Azambuja, R.X.; Morais, A.J.; Filipe, V. *X-Wines: A Wine Dataset for Recommender Systems and Machine Learning.* Big Data and Cognitive Computing 2023, 7(1), 20. https://doi.org/10.3390/bdcc7010020
 - **Spirits and beers:** contain information from [Open Food Facts](https://world.openfoodfacts.org), made available under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Both catalogues are derivative databases and are shared under the same license. Product photos are linked, not copied. They remain on Open Food Facts under CC BY-SA.
+- **Catalog.beer:** adapted from data from [Catalog.beer](https://catalog.beer), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A subset of breweries, converted to the app's format.
 
 ## Publishing a new version
 

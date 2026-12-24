@@ -18,6 +18,22 @@
       "sourceURL": "https://world.openfoodfacts.org/data"
     },
     {
+      "id": "catalogbeer",
+      "kind": "beer",
+      "version": "1",
+      "itemCount": 101478,
+      "url": "https://raw.githubusercontent.com/dbratcher/libbations-catalog/main/v1/catalogbeer-1.sqlite.deflate",
+      "bytes": 34664448,
+      "compressedBytes": 9130210,
+      "sha256": "a8eaff79d68757037c060192626c0b001ab4b2f94324016d202f5e867b9c4707",
+      "name": "Catalog.beer",
+      "summary": "101,478 beers by name, brewery and style (no barcodes)",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Adapted from data from Catalog.beer",
+      "sourceURL": "https://catalog.beer"
+    },
+    {
       "id": "spirits",
       "kind": "spirit",
       "name": "Spirits & Liqueurs",
